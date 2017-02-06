@@ -8,7 +8,7 @@
 2017/02/03(金)|Amazon ESとPython(1) Analyzer:Tokenizeを使ってみる:keyword, pattern, path_hierarchy |[20170203_analyzer.ipynb](https://github.com/imura81gt/everyday-python/blob/master/001_elasticsearch/20170203_analyzer.ipynb)
 2017/02/04(土)|(休…)     |
 2017/02/05(日)|Amazon ESとPython(2) Analyzer:Tokenizeを使ってみる:ngram, edge_ngram     |[20170205_analyzer.ipynb](https://github.com/imura81gt/everyday-python/blob/master/001_elasticsearch/20170205_analyzer.ipynb)
-2017/02/06(月)|     |
+2017/02/06(月)|Amazon ESとPython(3) Analyzer:kuromoji Analyzerを使ってみる:踊り文字を正規化するkuromoji_iteration_mark     |[20170206_analyzer.ipynb](https://github.com/imura81gt/everyday-python/blob/master/001_elasticsearch/20170206_analyzer.ipynb)
 2017/02/07(火)|     |
 2017/02/08(水)|     |
 2017/02/09(木)|     |
