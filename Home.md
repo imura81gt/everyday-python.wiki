@@ -14,14 +14,18 @@
 2017/02/09(木)|(言語処理100本ノックの準備でMeCabとかJuman++とかインストール)     |
 2017/02/10(金)|matplotlibのグラフを漫画風にする     |[20170210_matplotlib_xkcd_manga.ipynb](https://github.com/imura81gt/everyday-python/blob/master/002_visualization/py3/20170210_matplotlib_xkcd_manga.ipynb)
               |Juman++ | [20170210_jumanpp.ipynb](https://github.com/imura81gt/everyday-python/blob/master/003_nlp/20170210_jumanpp.ipynb)
-2017/02/11(土)|     |
-2017/02/12(日)|     |
-2017/02/13(月)|     |
+2017/02/11(土)|(休)     |
+2017/02/12(日)|(休)     |
+2017/02/13(月)|(休…)     |
 2017/02/14(火)|     |
 2017/02/15(水)|     |
 2017/02/16(木)|     |
 2017/02/17(金)|     |
 2017/02/18(土)|     |
+2017/02/19(日)|     |
+2017/02/20(月)|     |
+2017/02/21(火)|     |
+2017/02/22(水)|     |
 
 
 
